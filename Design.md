@@ -1,0 +1,3 @@
+![UML](http://i.imgur.com/9idEC3l.png)
+
+This design demonstrates how users of different roles interact with the interface to add Imgur hosted images (powered by the Imgur API) which generate posts and other users may add writing entries to the post. Then the original uploader of the image can respond to these writing entries. Anonymous users can see the posts as well as profiles which contain the works of artists and writers. Admins are able to CRUD users, posts, and writing entries in order to moderate the contents of the web app. 
