@@ -24,7 +24,7 @@ After logging in users may posts groups. After clicking on a group they may post
 
 ### A domain object related to another domain object
 
-Collaboration entries are stored within collaborations. These collaborations are listed in groups.
+Collaboration entries are stored within collaborations once they are posted. These collaborations are listed in groups. A user may navigate from a group down to a list of collaborations. Then they may navigate down to the different entries within the collaboration.
 
 ### An admin creates a user
 
