@@ -18,9 +18,9 @@ On a collaboration view page, if the username under a submission is clicked, the
 
 Groups are where collaborations are stored. User relations occur through collaboration pages. The user to user relations can be viewed there.
 
-### A user related to a domain object, e.g., a user bookmarks their favorite book, a user creates a playlist, a buyer buys a product
+### A user related to a domain object
 
-Users may posts groups. They may post collaborations. They may post within collaborations. They may then edit their submissions within the collaborations.
+After logging in users may posts groups. After clicking on a group they may post collaborations within the groups. After clicking the collaborations they may post within collaborations. They may then edit their submissions within the collaborations.
 
 ### A domain object related to another domain object
 
