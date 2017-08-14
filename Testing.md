@@ -16,7 +16,7 @@ On a collaboration view page, if the username under a submission is clicked, the
 
 ### A user views all other users related to the user
 
-Groups are where collaborations are stored. User relations occur through collaboration pages. The user to user relations can be viewed there.
+On the user page, which can be accessed through collaboration pages, the date the posts were created on can be clicked and this brings the viewer to the collaboration in which the user interacted with other users. Within collaborations are where user interactions happen and these can be tracked through all user pages.
 
 ### A user related to a domain object
 
