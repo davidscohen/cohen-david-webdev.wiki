@@ -8,7 +8,7 @@ When posting in a collaboration, visual artists, if not using Imgur, may also se
 
 ### A user views details of a particular domain object listed in the search results.
 
-When contributing to a collaboration, visual artists are encouraged to upload their image on Imgur which returns different image statistics upon upload (url, size, and file type). This is through an upload mechanism rather than a search mechanism. The search mechanism occurs through the flickr API search which is also an option for visual artists.
+When contributing to a collaboration, visual artists are encouraged to upload their image on Imgur which returns different image statistics upon upload (url, size, file type, and a display of the image). This is through an upload mechanism rather than a search mechanism. The search mechanism occurs through the flickr API search which is also an option for visual artists.
 
 ### A user views all domain objects related to the user
 
